@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8"/>
+<style>
+  @font-face {
+    font-family: "LibSerif";
+    src: url("file:///usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "LibSerif";
+    src: url("file:///usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "LibSans";
+    src: url("file:///usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    background: #f4ead8;
+    color: #14243e;
+  }
+  .sheet {
+    width: 1200px;
+    height: 630px;
+    position: relative;
+    background:
+      radial-gradient(ellipse at 50% 42%, #fbf6ee 0%, #f4ead8 62%, #e7d8be 100%);
+    padding: 26px;
+  }
+  .sheet::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.045;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+  .frame {
+    position: relative;
+    height: 100%;
+    border: 2px solid #14243e;
+    box-shadow:
+      inset 0 0 0 7px rgba(244,234,216,0),
+      inset 0 0 0 8px #f5c524;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 28px 64px 32px;
+  }
+  .crest { width: 292px; height: 182px; display: block; }
+  .kicker {
+    margin-top: 16px;
+    font-family: "LibSans", sans-serif;
+    font-size: 15px;
+    letter-spacing: 0.34em;
+    text-transform: uppercase;
+    color: #14243e;
+  }
+  h1 {
+    margin-top: 8px;
+    font-family: "LibSerif", serif;
+    font-weight: 700;
+    text-align: center;
+    color: #14243e;
+    line-height: 0.96;
+  }
+  .line1 { display: block; font-size: 78px; letter-spacing: -0.012em; }
+  .line2 { display: block; font-size: 86px; margin-top: 6px; letter-spacing: -0.015em; }
+  .rule {
+    width: 88px;
+    height: 4px;
+    background: #f5c524;
+    margin: 16px 0 12px;
+  }
+  .meta {
+    font-family: "LibSans", sans-serif;
+    font-size: 15px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: #14243e;
+  }
+</style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="frame">
+      <img class="crest" src="crest.svg" alt=""/>
+      <p class="kicker">English Language School</p>
+      <h1>
+        <span class="line1">Езикова гимназия</span>
+        <span class="line2">„Пловдив“</span>
+      </h1>
+      <div class="rule"></div>
+      <p class="meta">Пловдив · 1958</p>
+    </div>
+  </div>
+</body>
+</html>

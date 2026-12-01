@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Езикова гимназия „Пловдив“ · Английската гимназия",
+      "hasCanvas": false,
+      "bodyTextLen": 3027,
+      "bodyTextHash": "09d604f63e161ed7205535506a5f3e3c90877950d73a57c06523f155b092c9a0",
+      "bodyTextPrefix": "Към съдържанието ЕГ „Пловдив“ Английската гимназия Начало За нас",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Езикова гимназия „Пловдив“ · Английската гимназия",
+      "hasCanvas": false,
+      "bodyTextLen": 2960,
+      "bodyTextHash": "be19e7a15075b6909380706c932c0612c0707d95c42c8560a6a5d32f4aeb500f",
+      "bodyTextPrefix": "Към съдържанието ЕГ „Пловдив“ Английската гимназия Отвори менюто",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
